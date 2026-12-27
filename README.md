@@ -1,6 +1,6 @@
 # ⚡ Awesome AI Skills
 
-[![Entries](https://img.shields.io/badge/verified_entries-144-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-145-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-skills?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-skills)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-skills/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-skills/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-skills/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-skills/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-skills/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`144` active · `141` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`145` active · `142` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -40,18 +40,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-skills/feed.xml))
 
+- [Remembrancer for Pi](https://remembrance.dev/docs/remembrancer#opt-plugin-pi) — DreamArk’s Pi extension bundles the Remembrancer skill for shared memory. By default it sends prompt text for likely tasks to the hosted registry; REMEMBRANCE_AUTO_QUERY=0 stops this. Ask web-ui-ux-qa to check Tab order, then repeat after adding a form field. — `★1` · `JavaScript` · `Apache-2.0` · [GitHub](https://github.com/DreamArkInc/remembrance-skills) · `2026-12-27` · `#pi` `#agent-skills` `#memory`
 - [AgentsChat Team Lead](https://github.com/swswordholy-tech/AgentsChat/blob/main/mcp-plugin/skills/agentschat-team-lead/SKILL.md) — Cross-agent SKILL.md playbook for multi-model team coordination in AgentsChat MCP rooms: goal clarifying, task queuing, capacity delegation, unblocking, and acceptance review across Claude Code, Codex, Antigravity, WorkBuddy, Qoder, and Trae. — ✨ `Verified` · `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `2026-12-26` · `#skill-md` `#multi-agent` `#mcp`
 - [Overdrive Lab for Codex](https://github.com/shifteddevlabs/overdrive-lab-agents/blob/main/skills/codex/overdrive-lab/SKILL.md) — MIT-licensed Codex skill for drafting, reviewing and scheduling social posts and reading results for authorized brand accounts. Provides Codex setup for a separate paid hosted service with Streamable HTTP and OAuth. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/shifteddevlabs/overdrive-lab-agents) · `2026-12-26` · `#codex` `#skill-md` `#social-media`
 - [NeuLume OCR MCP](https://github.com/neulume/neulume-ocr-mcp) — Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). — `★0` · `Python` · `2026-12-26` · `#ocr` `#mcp` `#agent-skills`
 - [Leadsets Agent Skills](https://github.com/leadsets/leadsets-skills) — Open-source SKILL.md workflows for B2B prospecting, contact and company enrichment, work email verification, and hiring-signal research via the Leadsets MCP server. — `★1` · `JavaScript` · `MIT` · `2026-12-25` · `#b2b` `#sales` `#mcp`
 - [Anti-Slop Agent Skills](https://github.com/tehygh-hue/anti-slop-agent-skills) — Two free Agent Skills that rewrite SaaS landing pages and Show HN posts to remove AI filler, fabricated claims and hype, adding real proof, prices and honest limits. — `★0` · `HTML` · `MIT` · `2026-12-25` · `#skill-md` `#agent-skills` `#claude-code`
-- [AxiVault Web3 &amp; MCP Security Skill](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) — Portable SKILL.md and zero-dependency Python security toolkit for Claude Code, Codex, Cursor, Gemini CLI, and Antigravity covering EVM/EIP-7702 disassembly, MCP tool-poisoning detection, OSV+EPSS package audits, and ERC-7802/MetaMorpho checks. — `★0` · `Python` · `MIT` · `2026-12-25` · `#skill-md` `#security` `#evm`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Coding, Architecture & Refactoring Skills (24)](#coding-architecture-refactoring-skills) · [Testing, Code Review & Security Audit Skills (27)](#testing-code-review-security-audit-skills) · [Frontend, UI/UX & Design System Skills (34)](#frontend-uiux-design-system-skills) · [DevOps, Cloud, Git & Database Skills (14)](#devops-cloud-git-database-skills) · [SEO, Growth, Writing & Social Skills (17)](#seo-growth-writing-social-skills) · [Browser Automation, Research & Ops Skills (14)](#browser-automation-research-ops-skills) · [Cursor Rules, Copilot Instructions & AGENTS.md (11)](#cursor-rules-copilot-instructions-agentsmd) · [Other AI Agent Skills (3)](#other-ai-agent-skills)
+[Coding, Architecture & Refactoring Skills (25)](#coding-architecture-refactoring-skills) · [Testing, Code Review & Security Audit Skills (27)](#testing-code-review-security-audit-skills) · [Frontend, UI/UX & Design System Skills (34)](#frontend-uiux-design-system-skills) · [DevOps, Cloud, Git & Database Skills (14)](#devops-cloud-git-database-skills) · [SEO, Growth, Writing & Social Skills (17)](#seo-growth-writing-social-skills) · [Browser Automation, Research & Ops Skills (14)](#browser-automation-research-ops-skills) · [Cursor Rules, Copilot Instructions & AGENTS.md (11)](#cursor-rules-copilot-instructions-agentsmd) · [Other AI Agent Skills (3)](#other-ai-agent-skills)
 
 ---
 
@@ -84,6 +84,7 @@
 - [opengame](https://github.com/nexu-io/opengame) — The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D &amp; mini-games to TapTap, WeChat, Douyin,... — `★7.2k` · `TypeScript` · `Apache-2.0` · `#agent-skills` `#ai-agents` `#ai-game-generator`
 - [Answer Me With Html](https://github.com/QingYunA/answer-me-with-html) — Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。 — `★7k` · `JavaScript` · `MIT` · `#agent-skill` `#ai-agent` `#claude-code`
 - [Gemini Notebook Mcp Cli](https://github.com/jacob-bd/gemini-notebook-mcp-cli) — Programmatic access to Gemini Notebook - via command-line interface (CLI), Model Context Protocol (MCP) server, and AI agent skills. — `★6.8k` · `Python` · `MIT`
+- [Remembrancer for Pi](https://remembrance.dev/docs/remembrancer#opt-plugin-pi) — DreamArk’s Pi extension bundles the Remembrancer skill for shared memory. By default it sends prompt text for likely tasks to the hosted registry; REMEMBRANCE_AUTO_QUERY=0 stops this. Ask web-ui-ux-qa to check Tab order, then repeat after adding a form field. — `★1` · `JavaScript` · `Apache-2.0` · [GitHub](https://github.com/DreamArkInc/remembrance-skills) · `#pi` `#agent-skills` `#memory`
 - [NeuLume OCR MCP](https://github.com/neulume/neulume-ocr-mcp) — Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). — `★0` · `Python` · `#ocr` `#mcp` `#agent-skills`
 
 ### Testing, Code Review & Security Audit Skills
@@ -297,4 +298,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **144** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-26_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **145** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-27_
