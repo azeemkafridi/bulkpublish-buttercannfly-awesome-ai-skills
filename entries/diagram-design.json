@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/cathrynlavery/diagram-design",
   "license": "MIT",
-  "stars": 82920,
+  "stars": 84429,
   "language": "HTML",
-  "pushed_at": "2026-12-18",
+  "pushed_at": "2026-12-26",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 82920,
+  "stars_delta_7d": 1509,
+  "checked_at": "2026-12-28"
 }

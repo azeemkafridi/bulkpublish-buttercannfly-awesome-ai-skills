@@ -18,5 +18,8 @@
   "agent": "claude-code",
   "added_at": "2026-12-22",
   "pushed_at": "2026-12-03",
-  "stars": 9
+  "stars": 10,
+  "stars_prev": 9,
+  "stars_delta_7d": 1,
+  "checked_at": "2026-12-28"
 }

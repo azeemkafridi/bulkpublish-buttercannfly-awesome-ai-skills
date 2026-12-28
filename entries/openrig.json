@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/mvschwarz/openrig",
   "license": "Apache-2.0",
-  "stars": 9125,
+  "stars": 9198,
   "language": "TypeScript",
-  "pushed_at": "2026-12-18",
+  "pushed_at": "2026-12-28",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 9125,
+  "stars_delta_7d": 73,
+  "checked_at": "2026-12-28"
 }

@@ -5,11 +5,14 @@
   "category": "testing-review-security",
   "github": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
   "license": "MIT",
-  "stars": 18557,
+  "stars": 18590,
   "language": "Python",
-  "pushed_at": "2026-11-27",
+  "pushed_at": "2026-12-24",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 18557,
+  "stars_delta_7d": 33,
+  "checked_at": "2026-12-28"
 }

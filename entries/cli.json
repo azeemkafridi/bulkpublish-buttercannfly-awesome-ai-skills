@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/googleworkspace/cli",
   "license": "Apache-2.0",
-  "stars": 32851,
+  "stars": 32952,
   "language": "Rust",
   "pushed_at": "2026-12-15",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 32851,
+  "stars_delta_7d": 101,
+  "checked_at": "2026-12-28"
 }

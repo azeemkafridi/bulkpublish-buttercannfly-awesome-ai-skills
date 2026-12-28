@@ -5,11 +5,14 @@
   "category": "frontend-design-ui",
   "github": "https://github.com/google-labs-code/stitch-skills",
   "license": "Apache-2.0",
-  "stars": 18611,
+  "stars": 19109,
   "language": "TypeScript",
-  "pushed_at": "2026-12-16",
+  "pushed_at": "2026-12-22",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 18611,
+  "stars_delta_7d": 498,
+  "checked_at": "2026-12-28"
 }

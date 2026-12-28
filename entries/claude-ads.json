@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/AgriciDaniel/claude-ads",
   "license": "MIT",
-  "stars": 11934,
+  "stars": 12128,
   "language": "Python",
   "pushed_at": "2026-12-13",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 11934,
+  "stars_delta_7d": 194,
+  "checked_at": "2026-12-28"
 }

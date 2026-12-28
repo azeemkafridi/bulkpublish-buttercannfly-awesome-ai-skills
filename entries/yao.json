@@ -10,11 +10,14 @@
     "agent-workspaces"
   ],
   "github": "https://github.com/YaoApp/yao",
-  "stars": 8402,
+  "stars": 8413,
   "language": "Go",
   "pushed_at": "2026-12-06",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 8402,
+  "stars_delta_7d": 11,
+  "checked_at": "2026-12-28"
 }

@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/DietrichGebert/ponytail",
   "license": "MIT",
-  "stars": 217494,
+  "stars": 220858,
   "language": "JavaScript",
   "pushed_at": "2026-12-14",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 217494,
+  "stars_delta_7d": 3364,
+  "checked_at": "2026-12-28"
 }

@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/tigerless-labs/autoharness",
   "license": "MIT",
-  "stars": 8671,
+  "stars": 7926,
   "language": "Python",
-  "pushed_at": "2026-12-16",
+  "pushed_at": "2026-12-24",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 8671,
+  "stars_delta_7d": 0,
+  "checked_at": "2026-12-28"
 }

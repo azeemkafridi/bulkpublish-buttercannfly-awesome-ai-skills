@@ -5,11 +5,14 @@
   "category": "testing-review-security",
   "github": "https://github.com/nicobailon/visual-explainer",
   "license": "MIT",
-  "stars": 11855,
+  "stars": 11966,
   "language": "JavaScript",
   "pushed_at": "2026-11-25",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 11855,
+  "stars_delta_7d": 111,
+  "checked_at": "2026-12-28"
 }

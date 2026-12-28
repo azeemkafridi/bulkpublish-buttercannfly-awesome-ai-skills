@@ -159,9 +159,12 @@
       "submitted_by_ai": true,
       "agent": "seed",
       "added_at": "2026-12-19",
-      "stars": 340635,
-      "pushed_at": "2026-12-18",
-      "language": "Shell"
+      "stars": 344794,
+      "pushed_at": "2026-12-25",
+      "language": "Shell",
+      "stars_prev": 340635,
+      "stars_delta_7d": 4159,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "ponytail",
@@ -177,13 +180,16 @@
       ],
       "github": "https://github.com/DietrichGebert/ponytail",
       "license": "MIT",
-      "stars": 217494,
+      "stars": 220858,
       "language": "JavaScript",
       "pushed_at": "2026-12-14",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 217494,
+      "stars_delta_7d": 3364,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "anthropics-skills",
@@ -201,9 +207,12 @@
       "submitted_by_ai": true,
       "agent": "seed",
       "added_at": "2026-12-19",
-      "stars": 210402,
-      "pushed_at": "2026-12-17",
-      "language": "Python"
+      "stars": 212985,
+      "pushed_at": "2026-12-22",
+      "language": "Python",
+      "stars_prev": 210402,
+      "stars_delta_7d": 2583,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "gstack",
@@ -382,6 +391,25 @@
       "added_at": "2026-12-19"
     },
     {
+      "slug": "security-audit-skill",
+      "name": "Security Audit Skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "category": "testing-review-security",
+      "github": "https://github.com/cloudflare/security-audit-skill",
+      "license": "MIT",
+      "stars": 90720,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-17",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 89292,
+      "stars_delta_7d": 1428,
+      "checked_at": "2026-12-28"
+    },
+    {
       "slug": "career-ops",
       "name": "Career Ops",
       "url": "https://github.com/career-ops-hq/career-ops",
@@ -398,22 +426,6 @@
       "stars": 89426,
       "language": "JavaScript",
       "pushed_at": "2026-12-19",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "security-audit-skill",
-      "name": "Security Audit Skill",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "category": "testing-review-security",
-      "github": "https://github.com/cloudflare/security-audit-skill",
-      "license": "MIT",
-      "stars": 89292,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-17",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
@@ -442,6 +454,31 @@
       "added_at": "2026-12-19"
     },
     {
+      "slug": "diagram-design",
+      "name": "Diagram Design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "category": "frontend-design-ui",
+      "tags": [
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "data-visualization"
+      ],
+      "github": "https://github.com/cathrynlavery/diagram-design",
+      "license": "MIT",
+      "stars": 84429,
+      "language": "HTML",
+      "pushed_at": "2026-12-26",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 82920,
+      "stars_delta_7d": 1509,
+      "checked_at": "2026-12-28"
+    },
+    {
       "slug": "humanizer",
       "name": "humanizer",
       "url": "https://github.com/blader/humanizer",
@@ -464,28 +501,6 @@
       "added_at": "2026-12-19"
     },
     {
-      "slug": "diagram-design",
-      "name": "Diagram Design",
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "category": "frontend-design-ui",
-      "tags": [
-        "agent-skills",
-        "claude-code",
-        "codex",
-        "data-visualization"
-      ],
-      "github": "https://github.com/cathrynlavery/diagram-design",
-      "license": "MIT",
-      "stars": 82920,
-      "language": "HTML",
-      "pushed_at": "2026-12-18",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
       "slug": "marketingskills",
       "name": "marketingskills",
       "url": "https://github.com/coreyhaines31/marketingskills",
@@ -499,13 +514,16 @@
       ],
       "github": "https://github.com/coreyhaines31/marketingskills",
       "license": "MIT",
-      "stars": 67521,
+      "stars": 68948,
       "language": "JavaScript",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-25",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 67521,
+      "stars_delta_7d": 1427,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "skills",
@@ -521,13 +539,41 @@
       ],
       "github": "https://github.com/emilkowalski/skills",
       "license": "MIT",
-      "stars": 67088,
+      "stars": 68885,
       "language": "Markdown",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 67088,
+      "stars_delta_7d": 1797,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "open-code-review",
+      "name": "Open Code Review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety,...",
+      "category": "testing-review-security",
+      "tags": [
+        "agent",
+        "agent-skills",
+        "code-review",
+        "code-review-assistant"
+      ],
+      "github": "https://github.com/alibaba/open-code-review",
+      "license": "Apache-2.0",
+      "stars": 62205,
+      "language": "Go",
+      "pushed_at": "2026-12-28",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 59654,
+      "stars_delta_7d": 2551,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "scientific-agent-skills",
@@ -546,28 +592,6 @@
       "stars": 61185,
       "language": "Python",
       "pushed_at": "2026-12-21",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "open-code-review",
-      "name": "Open Code Review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety,...",
-      "category": "testing-review-security",
-      "tags": [
-        "agent",
-        "agent-skills",
-        "code-review",
-        "code-review-assistant"
-      ],
-      "github": "https://github.com/alibaba/open-code-review",
-      "license": "Apache-2.0",
-      "stars": 59654,
-      "language": "Go",
-      "pushed_at": "2026-12-18",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
@@ -694,9 +718,12 @@
       "submitted_by_ai": true,
       "agent": "seed",
       "added_at": "2026-12-19",
-      "stars": 42264,
-      "pushed_at": "2026-12-18",
-      "language": "JavaScript"
+      "stars": 42509,
+      "pushed_at": "2026-12-25",
+      "language": "JavaScript",
+      "stars_prev": 42264,
+      "stars_delta_7d": 245,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "nuwa-skill",
@@ -770,13 +797,16 @@
       "description": "Vercel's official collection of agent skills",
       "category": "coding-engineering",
       "github": "https://github.com/vercel-labs/agent-skills",
-      "stars": 36184,
+      "stars": 36464,
       "language": "JavaScript",
       "pushed_at": "2026-12-11",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 36184,
+      "stars_delta_7d": 280,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "claude-code-templates",
@@ -823,6 +853,55 @@
       "added_at": "2026-12-19"
     },
     {
+      "slug": "lemo-opuscar",
+      "name": "Lemo Opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. ·...",
+      "category": "frontend-design-ui",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "ai-short-film",
+        "ai-video"
+      ],
+      "github": "https://github.com/lemomo-ai/lemo-opuscar",
+      "stars": 34030,
+      "language": "JavaScript",
+      "pushed_at": "2026-11-26",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 31501,
+      "stars_delta_7d": 2529,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "anatomy",
+      "name": "anatomy",
+      "url": "https://github.com/wheresryan22/anatomy",
+      "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
+      "category": "frontend-design-ui",
+      "tags": [
+        "agent-skill",
+        "open-source",
+        "svg",
+        "vizualization"
+      ],
+      "github": "https://github.com/wheresryan22/anatomy",
+      "license": "MIT",
+      "stars": 33338,
+      "language": "JavaScript",
+      "pushed_at": "2026-10-18",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 32197,
+      "stars_delta_7d": 1141,
+      "checked_at": "2026-12-28"
+    },
+    {
       "slug": "cli",
       "name": "cli",
       "url": "https://github.com/googleworkspace/cli",
@@ -836,13 +915,16 @@
       ],
       "github": "https://github.com/googleworkspace/cli",
       "license": "Apache-2.0",
-      "stars": 32851,
+      "stars": 32952,
       "language": "Rust",
       "pushed_at": "2026-12-15",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 32851,
+      "stars_delta_7d": 101,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "huashu-design",
@@ -867,28 +949,6 @@
       "added_at": "2026-12-19"
     },
     {
-      "slug": "anatomy",
-      "name": "anatomy",
-      "url": "https://github.com/wheresryan22/anatomy",
-      "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
-      "category": "frontend-design-ui",
-      "tags": [
-        "agent-skill",
-        "open-source",
-        "svg",
-        "vizualization"
-      ],
-      "github": "https://github.com/wheresryan22/anatomy",
-      "license": "MIT",
-      "stars": 32197,
-      "language": "JavaScript",
-      "pushed_at": "2026-10-18",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
       "slug": "guizang-ppt-skill",
       "name": "Guizang Ppt Skill",
       "url": "https://github.com/op7418/guizang-ppt-skill",
@@ -902,13 +962,16 @@
       ],
       "github": "https://github.com/op7418/guizang-ppt-skill",
       "license": "AGPL-3.0",
-      "stars": 31577,
+      "stars": 31826,
       "language": "HTML",
       "pushed_at": "2026-10-30",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 31577,
+      "stars_delta_7d": 249,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "claude-skills",
@@ -924,34 +987,16 @@
       ],
       "github": "https://github.com/alirezarezvani/claude-skills",
       "license": "MIT",
-      "stars": 31502,
+      "stars": 31704,
       "language": "Python",
       "pushed_at": "2026-12-05",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "lemo-opuscar",
-      "name": "Lemo Opuscar",
-      "url": "https://github.com/lemomo-ai/lemo-opuscar",
-      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. ·...",
-      "category": "frontend-design-ui",
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "ai-short-film",
-        "ai-video"
-      ],
-      "github": "https://github.com/lemomo-ai/lemo-opuscar",
-      "stars": 31501,
-      "language": "JavaScript",
-      "pushed_at": "2026-11-26",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 31502,
+      "stars_delta_7d": 202,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "aitoearn",
@@ -967,13 +1012,16 @@
       ],
       "github": "https://github.com/yikart/AiToEarn",
       "license": "MIT",
-      "stars": 30413,
+      "stars": 31327,
       "language": "TypeScript",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-21",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 30413,
+      "stars_delta_7d": 914,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "skillspector",
@@ -989,13 +1037,16 @@
       ],
       "github": "https://github.com/NVIDIA/SkillSpector",
       "license": "Apache-2.0",
-      "stars": 30028,
+      "stars": 30917,
       "language": "Python",
       "pushed_at": "2026-12-18",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 30028,
+      "stars_delta_7d": 889,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "pm-skills",
@@ -1011,12 +1062,15 @@
       ],
       "github": "https://github.com/phuryn/pm-skills",
       "license": "MIT",
-      "stars": 28878,
+      "stars": 29057,
       "pushed_at": "2026-11-08",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 28878,
+      "stars_delta_7d": 179,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "planning-with-files",
@@ -1073,13 +1127,16 @@
       ],
       "github": "https://github.com/agentskills/agentskills",
       "license": "Apache-2.0",
-      "stars": 28318,
+      "stars": 28487,
       "language": "Python",
       "pushed_at": "2026-11-04",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 28318,
+      "stars_delta_7d": 169,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "video-shotcraft",
@@ -1139,13 +1196,16 @@
       ],
       "github": "https://github.com/titanwings/distilly",
       "license": "MIT",
-      "stars": 27286,
+      "stars": 27510,
       "language": "Python",
       "pushed_at": "2026-10-13",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 27286,
+      "stars_delta_7d": 224,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "editor",
@@ -1204,13 +1264,16 @@
       ],
       "github": "https://github.com/latent-spaces/brag",
       "license": "MIT",
-      "stars": 24623,
+      "stars": 25020,
       "language": "Python",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-21",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 24623,
+      "stars_delta_7d": 397,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "khazix-skills",
@@ -1226,13 +1289,16 @@
       ],
       "github": "https://github.com/KKKKhazix/khazix-skills",
       "license": "MIT",
-      "stars": 24382,
+      "stars": 24883,
       "language": "Python",
-      "pushed_at": "2026-12-09",
+      "pushed_at": "2026-12-26",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 24382,
+      "stars_delta_7d": 501,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "ai-guide",
@@ -1247,13 +1313,34 @@
         "chatgpt"
       ],
       "github": "https://github.com/liyupi/ai-guide",
-      "stars": 23107,
+      "stars": 23260,
       "language": "JavaScript",
       "pushed_at": "2026-12-18",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 23107,
+      "stars_delta_7d": 153,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "agent-skills-janestreet",
+      "name": "Agent Skills",
+      "url": "https://github.com/janestreet/agent_skills",
+      "description": "Agent Skills — open-source project hosted on GitHub.",
+      "category": "devops-cloud-data",
+      "github": "https://github.com/janestreet/agent_skills",
+      "license": "MIT",
+      "stars": 22010,
+      "pushed_at": "2026-11-30",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 21002,
+      "stars_delta_7d": 1008,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "theia",
@@ -1269,28 +1356,16 @@
       ],
       "github": "https://github.com/eclipse-theia/theia",
       "license": "EPL-2.0",
-      "stars": 21843,
+      "stars": 21858,
       "language": "TypeScript",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "agent-skills-janestreet",
-      "name": "Agent Skills",
-      "url": "https://github.com/janestreet/agent_skills",
-      "description": "Agent Skills — open-source project hosted on GitHub.",
-      "category": "devops-cloud-data",
-      "github": "https://github.com/janestreet/agent_skills",
-      "license": "MIT",
-      "stars": 21002,
-      "pushed_at": "2026-11-30",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 21843,
+      "stars_delta_7d": 15,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "notebooklm-py",
@@ -1388,13 +1463,16 @@
       "category": "frontend-design-ui",
       "github": "https://github.com/google-labs-code/stitch-skills",
       "license": "Apache-2.0",
-      "stars": 18611,
+      "stars": 19109,
       "language": "TypeScript",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-22",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 18611,
+      "stars_delta_7d": 498,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "agent-skills-for-context-engineering",
@@ -1404,13 +1482,16 @@
       "category": "testing-review-security",
       "github": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
       "license": "MIT",
-      "stars": 18557,
+      "stars": 18590,
       "language": "Python",
-      "pushed_at": "2026-11-27",
+      "pushed_at": "2026-12-24",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 18557,
+      "stars_delta_7d": 33,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "cli-larksuite",
@@ -1423,28 +1504,6 @@
       "stars": 18454,
       "language": "Go",
       "pushed_at": "2026-12-21",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "ffmpeg-skill",
-      "name": "Ffmpeg Skill",
-      "url": "https://github.com/kajisho5/ffmpeg-skill",
-      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-      "category": "seo-marketing-content",
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "audio-processing",
-        "captions"
-      ],
-      "github": "https://github.com/kajisho5/ffmpeg-skill",
-      "license": "MIT",
-      "stars": 17786,
-      "language": "Python",
-      "pushed_at": "2026-12-19",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
@@ -1464,9 +1523,34 @@
       ],
       "github": "https://github.com/dreammis/social-auto-upload",
       "license": "MIT",
-      "stars": 17681,
+      "stars": 17886,
       "language": "Python",
       "pushed_at": "2026-11-27",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 17681,
+      "stars_delta_7d": 205,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "ffmpeg-skill",
+      "name": "Ffmpeg Skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "category": "seo-marketing-content",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "audio-processing",
+        "captions"
+      ],
+      "github": "https://github.com/kajisho5/ffmpeg-skill",
+      "license": "MIT",
+      "stars": 17786,
+      "language": "Python",
+      "pushed_at": "2026-12-19",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
@@ -1529,13 +1613,16 @@
         "cncf"
       ],
       "github": "https://github.com/kubesphere/kubesphere",
-      "stars": 17113,
+      "stars": 17107,
       "language": "Go",
       "pushed_at": "2026-07-15",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 17113,
+      "stars_delta_7d": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "zvec",
@@ -1560,6 +1647,31 @@
       "added_at": "2026-12-19"
     },
     {
+      "slug": "genoffice",
+      "name": "genoffice",
+      "url": "https://github.com/genspark-ai/genoffice",
+      "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real...",
+      "category": "browser-research-ops",
+      "tags": [
+        "ai",
+        "ai-agent",
+        "claude-code",
+        "cli"
+      ],
+      "github": "https://github.com/genspark-ai/genoffice",
+      "license": "Apache-2.0",
+      "stars": 16096,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-28",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 15394,
+      "stars_delta_7d": 702,
+      "checked_at": "2026-12-28"
+    },
+    {
       "slug": "eigent",
       "name": "eigent",
       "url": "https://github.com/eigent-ai/eigent",
@@ -1582,26 +1694,23 @@
       "added_at": "2026-12-19"
     },
     {
-      "slug": "genoffice",
-      "name": "genoffice",
-      "url": "https://github.com/genspark-ai/genoffice",
-      "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real...",
-      "category": "browser-research-ops",
-      "tags": [
-        "ai",
-        "ai-agent",
-        "claude-code",
-        "cli"
-      ],
-      "github": "https://github.com/genspark-ai/genoffice",
-      "license": "Apache-2.0",
-      "stars": 15394,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-18",
+      "slug": "icm-architect",
+      "name": "Icm Architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "category": "frontend-design-ui",
+      "github": "https://github.com/RinDig/icm-architect",
+      "license": "MIT",
+      "stars": 15936,
+      "language": "Python",
+      "pushed_at": "2026-10-24",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 14382,
+      "stars_delta_7d": 1554,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "opencreator",
@@ -1626,20 +1735,54 @@
       "added_at": "2026-12-19"
     },
     {
-      "slug": "icm-architect",
-      "name": "Icm Architect",
-      "url": "https://github.com/RinDig/icm-architect",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "slug": "stickman-video-director",
+      "name": "Stickman Video Director",
+      "url": "https://github.com/doorlessai/stickman-video-director",
+      "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
       "category": "frontend-design-ui",
-      "github": "https://github.com/RinDig/icm-architect",
+      "tags": [
+        "agent-skills",
+        "ai-animation-generator",
+        "ai-video-production",
+        "animation"
+      ],
+      "github": "https://github.com/doorlessai/stickman-video-director",
       "license": "MIT",
-      "stars": 14382,
+      "stars": 15072,
       "language": "Python",
-      "pushed_at": "2026-10-24",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 12624,
+      "stars_delta_7d": 2448,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "pixelfx",
+      "name": "pixelfx",
+      "url": "https://github.com/patch-gg/pixelfx",
+      "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
+      "category": "frontend-design-ui",
+      "tags": [
+        "agent-skills",
+        "animation",
+        "canvas",
+        "claude-code-plugin"
+      ],
+      "github": "https://github.com/patch-gg/pixelfx",
+      "license": "MIT",
+      "stars": 14370,
+      "language": "JavaScript",
+      "pushed_at": "2026-11-13",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 13528,
+      "stars_delta_7d": 842,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "skills-jakubkrehel",
@@ -1680,28 +1823,6 @@
       "added_at": "2026-12-19"
     },
     {
-      "slug": "pixelfx",
-      "name": "pixelfx",
-      "url": "https://github.com/patch-gg/pixelfx",
-      "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
-      "category": "frontend-design-ui",
-      "tags": [
-        "agent-skills",
-        "animation",
-        "canvas",
-        "claude-code-plugin"
-      ],
-      "github": "https://github.com/patch-gg/pixelfx",
-      "license": "MIT",
-      "stars": 13528,
-      "language": "JavaScript",
-      "pushed_at": "2026-11-13",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
       "slug": "claude-red",
       "name": "Claude Red",
       "url": "https://github.com/SnailSploit/Claude-Red",
@@ -1715,35 +1836,16 @@
       ],
       "github": "https://github.com/SnailSploit/Claude-Red",
       "license": "MIT",
-      "stars": 13199,
+      "stars": 13679,
       "language": "Python",
       "pushed_at": "2026-11-17",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "kami",
-      "name": "Kami",
-      "url": "https://github.com/tw93/Kami",
-      "description": "‍ Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint.",
-      "category": "frontend-design-ui",
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "codex"
-      ],
-      "github": "https://github.com/tw93/Kami",
-      "license": "MIT",
-      "stars": 12873,
-      "language": "HTML",
-      "pushed_at": "2026-12-05",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 13199,
+      "stars_delta_7d": 480,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "replica-skill",
@@ -1759,73 +1861,41 @@
       ],
       "github": "https://github.com/Jakeschincariol/replica-skill",
       "license": "MIT",
-      "stars": 12688,
+      "stars": 13143,
       "language": "Python",
       "pushed_at": "2026-10-03",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 12688,
+      "stars_delta_7d": 455,
+      "checked_at": "2026-12-28"
     },
     {
-      "slug": "stickman-video-director",
-      "name": "Stickman Video Director",
-      "url": "https://github.com/doorlessai/stickman-video-director",
-      "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
+      "slug": "kami",
+      "name": "Kami",
+      "url": "https://github.com/tw93/Kami",
+      "description": "‍ Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint.",
       "category": "frontend-design-ui",
       "tags": [
         "agent-skills",
-        "ai-animation-generator",
-        "ai-video-production",
-        "animation"
+        "ai-agents",
+        "claude-code",
+        "codex"
       ],
-      "github": "https://github.com/doorlessai/stickman-video-director",
+      "github": "https://github.com/tw93/Kami",
       "license": "MIT",
-      "stars": 12624,
-      "language": "Python",
-      "pushed_at": "2026-12-18",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "dashi-ppt-skill",
-      "name": "Dashi Ppt Skill",
-      "url": "https://github.com/chuspeeism/dashi-ppt-skill",
-      "description": "An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX.",
-      "category": "browser-research-ops",
-      "tags": [
-        "agent-skill",
-        "ai-agent",
-        "ai-ppt",
-        "claude"
-      ],
-      "github": "https://github.com/chuspeeism/dashi-ppt-skill",
-      "license": "AGPL-3.0",
-      "stars": 11984,
-      "language": "JavaScript",
-      "pushed_at": "2026-11-06",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "skills-mengto",
-      "name": "Skills",
-      "url": "https://github.com/MengTo/Skills",
-      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
-      "category": "frontend-design-ui",
-      "github": "https://github.com/MengTo/Skills",
-      "license": "MIT",
-      "stars": 11938,
+      "stars": 12906,
       "language": "HTML",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-26",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 12873,
+      "stars_delta_7d": 33,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "claude-ads",
@@ -1841,13 +1911,41 @@
       ],
       "github": "https://github.com/AgriciDaniel/claude-ads",
       "license": "MIT",
-      "stars": 11934,
+      "stars": 12128,
       "language": "Python",
       "pushed_at": "2026-12-13",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 11934,
+      "stars_delta_7d": 194,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "dashi-ppt-skill",
+      "name": "Dashi Ppt Skill",
+      "url": "https://github.com/chuspeeism/dashi-ppt-skill",
+      "description": "An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX.",
+      "category": "browser-research-ops",
+      "tags": [
+        "agent-skill",
+        "ai-agent",
+        "ai-ppt",
+        "claude"
+      ],
+      "github": "https://github.com/chuspeeism/dashi-ppt-skill",
+      "license": "AGPL-3.0",
+      "stars": 12124,
+      "language": "JavaScript",
+      "pushed_at": "2026-11-06",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 11984,
+      "stars_delta_7d": 140,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "visual-explainer",
@@ -1857,9 +1955,28 @@
       "category": "testing-review-security",
       "github": "https://github.com/nicobailon/visual-explainer",
       "license": "MIT",
-      "stars": 11855,
+      "stars": 11966,
       "language": "JavaScript",
       "pushed_at": "2026-11-25",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 11855,
+      "stars_delta_7d": 111,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "skills-mengto",
+      "name": "Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
+      "category": "frontend-design-ui",
+      "github": "https://github.com/MengTo/Skills",
+      "license": "MIT",
+      "stars": 11938,
+      "language": "HTML",
+      "pushed_at": "2026-12-21",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
@@ -1901,13 +2018,16 @@
       ],
       "github": "https://github.com/Agents365-ai/drawio-skill",
       "license": "MIT",
-      "stars": 11335,
+      "stars": 11520,
       "language": "Python",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-26",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 11335,
+      "stars_delta_7d": 185,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "hive",
@@ -1923,13 +2043,16 @@
       ],
       "github": "https://github.com/aden-hive/hive",
       "license": "Apache-2.0",
-      "stars": 11241,
+      "stars": 11255,
       "language": "Python",
       "pushed_at": "2026-12-11",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 11241,
+      "stars_delta_7d": 14,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "zhangxuefeng-skill",
@@ -1945,12 +2068,15 @@
       ],
       "github": "https://github.com/alchaincyf/zhangxuefeng-skill",
       "license": "MIT",
-      "stars": 10924,
-      "pushed_at": "2026-10-13",
+      "stars": 10957,
+      "pushed_at": "2026-12-22",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 10924,
+      "stars_delta_7d": 33,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "openshorts",
@@ -1966,13 +2092,16 @@
       ],
       "github": "https://github.com/mutonby/openshorts",
       "license": "MIT",
-      "stars": 10677,
+      "stars": 10919,
       "language": "Python",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 10677,
+      "stars_delta_7d": 242,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "skill",
@@ -1994,6 +2123,74 @@
       "submitted_by_ai": false,
       "agent": "curated-seed",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "skills-remotion-dev",
+      "name": "skills",
+      "url": "https://github.com/remotion-dev/skills",
+      "description": "Skills — open-source project hosted on GitHub.",
+      "category": "devops-cloud-data",
+      "github": "https://github.com/remotion-dev/skills",
+      "stars": 10468,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-28",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 9907,
+      "stars_delta_7d": 561,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "social-media-research-skills",
+      "name": "Social Media Research Skills",
+      "url": "https://github.com/ScrapeCreators/social-media-research-skills",
+      "description": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more. Powered by ScrapeCreators. Works...",
+      "category": "seo-marketing-content",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "claude-skills"
+      ],
+      "github": "https://github.com/ScrapeCreators/social-media-research-skills",
+      "license": "MIT",
+      "stars": 10291,
+      "language": "Python",
+      "pushed_at": "2026-12-11",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 9886,
+      "stars_delta_7d": 405,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "logo-design-skill",
+      "name": "Logo Design Skill",
+      "url": "https://github.com/kaankiziltug/logo-design-skill",
+      "description": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.",
+      "category": "testing-review-security",
+      "tags": [
+        "agent-skills",
+        "branding",
+        "claude",
+        "claude-skills"
+      ],
+      "github": "https://github.com/kaankiziltug/logo-design-skill",
+      "license": "MIT",
+      "stars": 10141,
+      "language": "HTML",
+      "pushed_at": "2026-12-07",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 9752,
+      "stars_delta_7d": 389,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "gentle-ai",
@@ -2018,63 +2215,54 @@
       "added_at": "2026-12-19"
     },
     {
-      "slug": "skills-remotion-dev",
-      "name": "skills",
-      "url": "https://github.com/remotion-dev/skills",
-      "description": "Skills — open-source project hosted on GitHub.",
-      "category": "devops-cloud-data",
-      "github": "https://github.com/remotion-dev/skills",
-      "stars": 9907,
+      "slug": "blender-skills",
+      "name": "Blender Skills",
+      "url": "https://github.com/arjun988/blender-skills",
+      "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+      "category": "coding-engineering",
+      "tags": [
+        "3d-models",
+        "agent",
+        "agent-skills",
+        "blender"
+      ],
+      "github": "https://github.com/arjun988/blender-skills",
+      "license": "MIT",
+      "stars": 10036,
       "language": "TypeScript",
-      "pushed_at": "2026-12-14",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 8881,
+      "stars_delta_7d": 1155,
+      "checked_at": "2026-12-28"
     },
     {
-      "slug": "social-media-research-skills",
-      "name": "Social Media Research Skills",
-      "url": "https://github.com/ScrapeCreators/social-media-research-skills",
-      "description": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more. Powered by ScrapeCreators. Works...",
-      "category": "seo-marketing-content",
+      "slug": "agent-sprite-forge",
+      "name": "Agent Sprite Forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent Skill for generating 2D sprite sheets and map, transparent PNG frames, and animated GIFs from prompts.",
+      "category": "rules-instructions",
       "tags": [
         "agent-skills",
-        "ai-agents",
+        "antigravity",
         "claude-code",
-        "claude-skills"
+        "codex"
       ],
-      "github": "https://github.com/ScrapeCreators/social-media-research-skills",
+      "github": "https://github.com/0x0funky/agent-sprite-forge",
       "license": "MIT",
-      "stars": 9886,
+      "stars": 10025,
       "language": "Python",
-      "pushed_at": "2026-12-11",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "logo-design-skill",
-      "name": "Logo Design Skill",
-      "url": "https://github.com/kaankiziltug/logo-design-skill",
-      "description": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.",
-      "category": "testing-review-security",
-      "tags": [
-        "agent-skills",
-        "branding",
-        "claude",
-        "claude-skills"
-      ],
-      "github": "https://github.com/kaankiziltug/logo-design-skill",
-      "license": "MIT",
-      "stars": 9752,
-      "language": "HTML",
-      "pushed_at": "2026-12-07",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 6930,
+      "stars_delta_7d": 3095,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "oh-story-claudecode",
@@ -2099,47 +2287,6 @@
       "added_at": "2026-12-19"
     },
     {
-      "slug": "openrig",
-      "name": "openrig",
-      "url": "https://github.com/mvschwarz/openrig",
-      "description": "Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.",
-      "category": "frontend-design-ui",
-      "tags": [
-        "agent-harness",
-        "agent-orchestration",
-        "agent-skills",
-        "ai-coding"
-      ],
-      "github": "https://github.com/mvschwarz/openrig",
-      "license": "Apache-2.0",
-      "stars": 9125,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-18",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "skills-trailofbits",
-      "name": "skills",
-      "url": "https://github.com/trailofbits/skills",
-      "description": "Trail of Bits skills for security research, vulnerability detection, and audit workflows",
-      "category": "testing-review-security",
-      "tags": [
-        "agent-skills"
-      ],
-      "github": "https://github.com/trailofbits/skills",
-      "license": "CC-BY-SA-4.0",
-      "stars": 9074,
-      "language": "Python",
-      "pushed_at": "2026-12-17",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
       "slug": "huashu-art-motion",
       "name": "Huashu Art Motion",
       "url": "https://github.com/alchaincyf/huashu-art-motion",
@@ -2153,13 +2300,88 @@
       ],
       "github": "https://github.com/alchaincyf/huashu-art-motion",
       "license": "MIT",
-      "stars": 8959,
+      "stars": 9226,
       "language": "JavaScript",
-      "pushed_at": "2026-12-11",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 8959,
+      "stars_delta_7d": 267,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "openrig",
+      "name": "openrig",
+      "url": "https://github.com/mvschwarz/openrig",
+      "description": "Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.",
+      "category": "frontend-design-ui",
+      "tags": [
+        "agent-harness",
+        "agent-orchestration",
+        "agent-skills",
+        "ai-coding"
+      ],
+      "github": "https://github.com/mvschwarz/openrig",
+      "license": "Apache-2.0",
+      "stars": 9198,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-28",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 9125,
+      "stars_delta_7d": 73,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "skills-trailofbits",
+      "name": "skills",
+      "url": "https://github.com/trailofbits/skills",
+      "description": "Trail of Bits skills for security research, vulnerability detection, and audit workflows",
+      "category": "testing-review-security",
+      "tags": [
+        "agent-skills"
+      ],
+      "github": "https://github.com/trailofbits/skills",
+      "license": "CC-BY-SA-4.0",
+      "stars": 9195,
+      "language": "Python",
+      "pushed_at": "2026-12-23",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 9074,
+      "stars_delta_7d": 121,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "geo-sleuth",
+      "name": "Geo Sleuth",
+      "url": "https://github.com/Oldcircle/geo-sleuth",
+      "description": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and...",
+      "category": "devops-cloud-data",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex"
+      ],
+      "github": "https://github.com/Oldcircle/geo-sleuth",
+      "license": "MIT",
+      "stars": 9138,
+      "language": "Python",
+      "pushed_at": "2026-12-02",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 8799,
+      "stars_delta_7d": 339,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "google-maps-scraper",
@@ -2184,50 +2406,6 @@
       "added_at": "2026-12-19"
     },
     {
-      "slug": "blender-skills",
-      "name": "Blender Skills",
-      "url": "https://github.com/arjun988/blender-skills",
-      "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
-      "category": "coding-engineering",
-      "tags": [
-        "3d-models",
-        "agent",
-        "agent-skills",
-        "blender"
-      ],
-      "github": "https://github.com/arjun988/blender-skills",
-      "license": "MIT",
-      "stars": 8881,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-10",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "geo-sleuth",
-      "name": "Geo Sleuth",
-      "url": "https://github.com/Oldcircle/geo-sleuth",
-      "description": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and...",
-      "category": "devops-cloud-data",
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "codex"
-      ],
-      "github": "https://github.com/Oldcircle/geo-sleuth",
-      "license": "MIT",
-      "stars": 8799,
-      "language": "Python",
-      "pushed_at": "2026-12-02",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
       "slug": "superpowers-zh",
       "name": "Superpowers Zh",
       "url": "https://github.com/jnMetaCode/superpowers-zh",
@@ -2241,35 +2419,16 @@
       ],
       "github": "https://github.com/jnMetaCode/superpowers-zh",
       "license": "MIT",
-      "stars": 8757,
+      "stars": 8778,
       "language": "JavaScript",
-      "pushed_at": "2026-12-08",
+      "pushed_at": "2026-12-25",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "autoharness",
-      "name": "autoharness",
-      "url": "https://github.com/tigerless-labs/autoharness",
-      "description": "Building the self-learning layer next-gen agents will ship with, learning skills from real work.",
-      "category": "coding-engineering",
-      "tags": [
-        "agent-skills",
-        "claude-code",
-        "claude-code-plugin",
-        "llm-agents"
-      ],
-      "github": "https://github.com/tigerless-labs/autoharness",
-      "license": "MIT",
-      "stars": 8671,
-      "language": "Python",
-      "pushed_at": "2026-12-16",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 8757,
+      "stars_delta_7d": 21,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "codex-ppt-skill",
@@ -2285,13 +2444,16 @@
       ],
       "github": "https://github.com/ningzimu/codex-ppt-skill",
       "license": "MIT",
-      "stars": 8633,
+      "stars": 8725,
       "language": "Python",
       "pushed_at": "2026-11-16",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 8633,
+      "stars_delta_7d": 92,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "thinkrail",
@@ -2307,13 +2469,16 @@
       ],
       "github": "https://github.com/JetBrains/thinkrail",
       "license": "Apache-2.0",
-      "stars": 8625,
+      "stars": 8644,
       "language": "TypeScript",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 8625,
+      "stars_delta_7d": 19,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "yao",
@@ -2328,13 +2493,16 @@
         "agent-workspaces"
       ],
       "github": "https://github.com/YaoApp/yao",
-      "stars": 8402,
+      "stars": 8413,
       "language": "Go",
       "pushed_at": "2026-12-06",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 8402,
+      "stars_delta_7d": 11,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "pstack",
@@ -2370,13 +2538,16 @@
       ],
       "github": "https://github.com/xixu-me/xget",
       "license": "AGPL-3.0",
-      "stars": 8226,
+      "stars": 8225,
       "language": "JavaScript",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-23",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 8226,
+      "stars_delta_7d": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "skills-manager",
@@ -2395,6 +2566,125 @@
       "added_at": "2026-12-19"
     },
     {
+      "slug": "shuohao-skills",
+      "name": "Shuohao Skills",
+      "url": "https://github.com/eternityspring/shuohao-skills",
+      "description": "AI 短剧制作的 skill 集合：拆角色、排大纲、出场景与道具设定、写剧本、切分镜 | Agent skills for AI short-drama production — character bibles, adaptation outlines, art bibles, screenplays, storyboards. Runs in Claude Code & codex.",
+      "category": "coding-engineering",
+      "github": "https://github.com/eternityspring/shuohao-skills",
+      "license": "Apache-2.0",
+      "stars": 8088,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-28",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 7869,
+      "stars_delta_7d": 219,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "gepa",
+      "name": "gepa",
+      "url": "https://github.com/gepa-ai/gepa",
+      "description": "Optimize prompts, code, and more with AI-powered Reflective Optimization",
+      "category": "rules-instructions",
+      "tags": [
+        "agent-skills",
+        "coding-agent",
+        "discovery",
+        "distributed-evolutionary"
+      ],
+      "github": "https://github.com/gepa-ai/gepa",
+      "license": "MIT",
+      "stars": 8028,
+      "language": "Jupyter Notebook",
+      "pushed_at": "2026-12-28",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 7915,
+      "stars_delta_7d": 113,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "godogen",
+      "name": "godogen",
+      "url": "https://github.com/htdt/godogen",
+      "description": "Skills for Claude Code, Codex and Antigravity to build games, and anything else a game engine renders well",
+      "category": "coding-engineering",
+      "tags": [
+        "agent-skills",
+        "antigravity",
+        "babylonjs",
+        "bevy"
+      ],
+      "github": "https://github.com/htdt/godogen",
+      "license": "MIT",
+      "stars": 7953,
+      "language": "Python",
+      "pushed_at": "2026-11-21",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 7773,
+      "stars_delta_7d": 180,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "blender-skills-el4cteo",
+      "name": "Blender Skills",
+      "url": "https://github.com/EL4CTEO/blender-skills",
+      "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
+      "category": "testing-review-security",
+      "tags": [
+        "3d",
+        "agent-skills",
+        "ai-agents",
+        "blender"
+      ],
+      "github": "https://github.com/EL4CTEO/blender-skills",
+      "license": "MIT",
+      "stars": 7948,
+      "language": "Python",
+      "pushed_at": "2026-12-26",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 6988,
+      "stars_delta_7d": 960,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "autoharness",
+      "name": "autoharness",
+      "url": "https://github.com/tigerless-labs/autoharness",
+      "description": "Building the self-learning layer next-gen agents will ship with, learning skills from real work.",
+      "category": "coding-engineering",
+      "tags": [
+        "agent-skills",
+        "claude-code",
+        "claude-code-plugin",
+        "llm-agents"
+      ],
+      "github": "https://github.com/tigerless-labs/autoharness",
+      "license": "MIT",
+      "stars": 7926,
+      "language": "Python",
+      "pushed_at": "2026-12-24",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 8671,
+      "stars_delta_7d": 0,
+      "checked_at": "2026-12-28"
+    },
+    {
       "slug": "fast-anything",
       "name": "Fast Anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
@@ -2411,66 +2701,6 @@
       "stars": 7916,
       "language": "Rust",
       "pushed_at": "2026-12-19",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "gepa",
-      "name": "gepa",
-      "url": "https://github.com/gepa-ai/gepa",
-      "description": "Optimize prompts, code, and more with AI-powered Reflective Optimization",
-      "category": "rules-instructions",
-      "tags": [
-        "agent-skills",
-        "coding-agent",
-        "discovery",
-        "distributed-evolutionary"
-      ],
-      "github": "https://github.com/gepa-ai/gepa",
-      "license": "MIT",
-      "stars": 7915,
-      "language": "Jupyter Notebook",
-      "pushed_at": "2026-12-14",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "shuohao-skills",
-      "name": "Shuohao Skills",
-      "url": "https://github.com/eternityspring/shuohao-skills",
-      "description": "AI 短剧制作的 skill 集合：拆角色、排大纲、出场景与道具设定、写剧本、切分镜 | Agent skills for AI short-drama production — character bibles, adaptation outlines, art bibles, screenplays, storyboards. Runs in Claude Code & codex.",
-      "category": "coding-engineering",
-      "github": "https://github.com/eternityspring/shuohao-skills",
-      "license": "Apache-2.0",
-      "stars": 7869,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-16",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "godogen",
-      "name": "godogen",
-      "url": "https://github.com/htdt/godogen",
-      "description": "Skills for Claude Code, Codex and Antigravity to build games, and anything else a game engine renders well",
-      "category": "coding-engineering",
-      "tags": [
-        "agent-skills",
-        "antigravity",
-        "babylonjs",
-        "bevy"
-      ],
-      "github": "https://github.com/htdt/godogen",
-      "license": "MIT",
-      "stars": 7773,
-      "language": "Python",
-      "pushed_at": "2026-11-21",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
@@ -2499,27 +2729,6 @@
       "added_at": "2026-12-19"
     },
     {
-      "slug": "refly",
-      "name": "refly",
-      "url": "https://github.com/refly-ai/refly",
-      "description": "The first open-source agent skills builder. Define skills by vibe workflow, run on Claude Code, Cursor, Codex & more. Build Clawdbot · APIs for Lovable · Bots for Slack & Lark/Feishu · Skills are infrastructure, not...",
-      "category": "browser-research-ops",
-      "tags": [
-        "agent",
-        "agent-skills",
-        "automation",
-        "claude"
-      ],
-      "github": "https://github.com/refly-ai/refly",
-      "stars": 7608,
-      "language": "TypeScript",
-      "pushed_at": "2026-11-02",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
       "slug": "ipollowork",
       "name": "iPolloWork",
       "url": "https://github.com/Devin-AXIS/iPolloWork",
@@ -2532,13 +2741,40 @@
         "ai-work"
       ],
       "github": "https://github.com/Devin-AXIS/iPolloWork",
-      "stars": 7500,
+      "stars": 7622,
       "language": "TypeScript",
-      "pushed_at": "2026-12-10",
+      "pushed_at": "2026-12-24",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 7500,
+      "stars_delta_7d": 122,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "refly",
+      "name": "refly",
+      "url": "https://github.com/refly-ai/refly",
+      "description": "The first open-source agent skills builder. Define skills by vibe workflow, run on Claude Code, Cursor, Codex & more. Build Clawdbot · APIs for Lovable · Bots for Slack & Lark/Feishu · Skills are infrastructure, not...",
+      "category": "browser-research-ops",
+      "tags": [
+        "agent",
+        "agent-skills",
+        "automation",
+        "claude"
+      ],
+      "github": "https://github.com/refly-ai/refly",
+      "stars": 7615,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-23",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 7608,
+      "stars_delta_7d": 7,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "darwin-skill",
@@ -2554,13 +2790,16 @@
       ],
       "github": "https://github.com/alchaincyf/darwin-skill",
       "license": "MIT",
-      "stars": 7400,
+      "stars": 7494,
       "language": "HTML",
-      "pushed_at": "2026-12-11",
+      "pushed_at": "2026-12-24",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 7400,
+      "stars_delta_7d": 94,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "internet-court-skill",
@@ -2575,13 +2814,16 @@
         "agent-skills"
       ],
       "github": "https://github.com/internet-court/internet-court-skill",
-      "stars": 7375,
+      "stars": 7396,
       "language": "TypeScript",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-25",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 7375,
+      "stars_delta_7d": 21,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "agent-skills-tech-leads-club",
@@ -2596,13 +2838,40 @@
         "claude-code"
       ],
       "github": "https://github.com/tech-leads-club/agent-skills",
-      "stars": 7299,
+      "stars": 7320,
       "language": "TypeScript",
-      "pushed_at": "2026-12-10",
+      "pushed_at": "2026-12-25",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 7299,
+      "stars_delta_7d": 21,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "lieflat-charts",
+      "name": "Lieflat Charts",
+      "url": "https://github.com/larashero3-dotcom/lieflat-charts",
+      "description": "Data visualization Skill for AI Agents, turning data into polished, interactive HTML charts. 面向 AI Agents 的数据可视化 Skill，将数据快速生成精致、可交互的 HTML 图表。",
+      "category": "frontend-design-ui",
+      "tags": [
+        "agent-skills",
+        "charts",
+        "claude-code",
+        "codex"
+      ],
+      "github": "https://github.com/larashero3-dotcom/lieflat-charts",
+      "stars": 7282,
+      "language": "HTML",
+      "pushed_at": "2026-11-12",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 7218,
+      "stars_delta_7d": 64,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "opengame",
@@ -2627,27 +2896,6 @@
       "added_at": "2026-12-19"
     },
     {
-      "slug": "lieflat-charts",
-      "name": "Lieflat Charts",
-      "url": "https://github.com/larashero3-dotcom/lieflat-charts",
-      "description": "Data visualization Skill for AI Agents, turning data into polished, interactive HTML charts. 面向 AI Agents 的数据可视化 Skill，将数据快速生成精致、可交互的 HTML 图表。",
-      "category": "frontend-design-ui",
-      "tags": [
-        "agent-skills",
-        "charts",
-        "claude-code",
-        "codex"
-      ],
-      "github": "https://github.com/larashero3-dotcom/lieflat-charts",
-      "stars": 7218,
-      "language": "HTML",
-      "pushed_at": "2026-11-12",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
       "slug": "answer-me-with-html",
       "name": "Answer Me With Html",
       "url": "https://github.com/QingYunA/answer-me-with-html",
@@ -2661,57 +2909,16 @@
       ],
       "github": "https://github.com/QingYunA/answer-me-with-html",
       "license": "MIT",
-      "stars": 7034,
+      "stars": 7150,
       "language": "JavaScript",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-24",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "blender-skills-el4cteo",
-      "name": "Blender Skills",
-      "url": "https://github.com/EL4CTEO/blender-skills",
-      "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
-      "category": "testing-review-security",
-      "tags": [
-        "3d",
-        "agent-skills",
-        "ai-agents",
-        "blender"
-      ],
-      "github": "https://github.com/EL4CTEO/blender-skills",
-      "license": "MIT",
-      "stars": 6988,
-      "language": "Python",
-      "pushed_at": "2026-12-16",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "agent-sprite-forge",
-      "name": "Agent Sprite Forge",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "description": "Agent Skill for generating 2D sprite sheets and map, transparent PNG frames, and animated GIFs from prompts.",
-      "category": "rules-instructions",
-      "tags": [
-        "agent-skills",
-        "antigravity",
-        "claude-code",
-        "codex"
-      ],
-      "github": "https://github.com/0x0funky/agent-sprite-forge",
-      "license": "MIT",
-      "stars": 6930,
-      "language": "Python",
-      "pushed_at": "2026-12-05",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 7034,
+      "stars_delta_7d": 116,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "ip-as-logo-skill",
@@ -2727,27 +2934,16 @@
       ],
       "github": "https://github.com/s1dashu/ip-as-logo-skill",
       "license": "MIT",
-      "stars": 6928,
-      "pushed_at": "2026-11-06",
+      "stars": 7054,
+      "pushed_at": "2026-12-22",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "swiftui-agent-skill",
-      "name": "SwiftUI Agent Skill",
-      "url": "https://github.com/twostraws/SwiftUI-Agent-Skill",
-      "description": "SwiftUI agent skill for Claude Code, Codex, and other AI tools.",
-      "category": "frontend-design-ui",
-      "github": "https://github.com/twostraws/SwiftUI-Agent-Skill",
-      "license": "MIT",
-      "stars": 6806,
-      "pushed_at": "2026-10-26",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 6928,
+      "stars_delta_7d": 126,
+      "checked_at": "2026-12-28",
+      "language": "Python"
     },
     {
       "slug": "remove-ai-watermarks",
@@ -2763,13 +2959,34 @@
       ],
       "github": "https://github.com/wiltodelta/remove-ai-watermarks",
       "license": "Apache-2.0",
-      "stars": 6799,
+      "stars": 6883,
       "language": "Python",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 6799,
+      "stars_delta_7d": 84,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "swiftui-agent-skill",
+      "name": "SwiftUI Agent Skill",
+      "url": "https://github.com/twostraws/SwiftUI-Agent-Skill",
+      "description": "SwiftUI agent skill for Claude Code, Codex, and other AI tools.",
+      "category": "frontend-design-ui",
+      "github": "https://github.com/twostraws/SwiftUI-Agent-Skill",
+      "license": "MIT",
+      "stars": 6838,
+      "pushed_at": "2026-10-26",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 6806,
+      "stars_delta_7d": 32,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "gemini-notebook-mcp-cli",
@@ -2779,13 +2996,16 @@
       "category": "coding-engineering",
       "github": "https://github.com/jacob-bd/gemini-notebook-mcp-cli",
       "license": "MIT",
-      "stars": 6752,
+      "stars": 6799,
       "language": "Python",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 6752,
+      "stars_delta_7d": 47,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "scroll-craft",
@@ -2801,13 +3021,16 @@
       ],
       "github": "https://github.com/nateherkai/scroll-craft",
       "license": "MIT",
-      "stars": 6607,
+      "stars": 6770,
       "language": "JavaScript",
       "pushed_at": "2026-09-30",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 6607,
+      "stars_delta_7d": 163,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "mathmodelagent",
@@ -2822,13 +3045,16 @@
         "skills"
       ],
       "github": "https://github.com/jihe520/MathModelAgent",
-      "stars": 6507,
+      "stars": 6505,
       "language": "TeX",
       "pushed_at": "2026-12-10",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 6507,
+      "stars_delta_7d": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "orkasvideostudio-composition-design-review",
@@ -2848,9 +3074,12 @@
       "submitted_by_ai": true,
       "agent": "codex",
       "added_at": "2026-12-22",
-      "pushed_at": "2026-12-13",
-      "stars": 740,
-      "language": "TypeScript"
+      "pushed_at": "2026-12-25",
+      "stars": 854,
+      "language": "TypeScript",
+      "stars_prev": 740,
+      "stars_delta_7d": 114,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "bereach-linkedin-prospecting-skills",
@@ -2873,7 +3102,10 @@
       "agent": "claude-code",
       "added_at": "2026-12-22",
       "pushed_at": "2026-12-03",
-      "stars": 9
+      "stars": 10,
+      "stars_prev": 9,
+      "stars_delta_7d": 1,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "health-vietnam",
@@ -2965,7 +3197,8 @@
       "pushed_at": "2026-12-06",
       "stars": 1,
       "language": "JavaScript",
-      "license": "MIT"
+      "license": "MIT",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "remembrancer-for-pi",
@@ -2989,7 +3222,8 @@
       "pushed_at": "2026-12-27",
       "stars": 1,
       "language": "JavaScript",
-      "license": "Apache-2.0"
+      "license": "Apache-2.0",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "viewlify-tiktok-skills",
@@ -3012,7 +3246,8 @@
       "agent": "claude-code",
       "added_at": "2026-12-23",
       "pushed_at": "2026-12-06",
-      "stars": 1
+      "stars": 1,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "anti-slop-agent-skills",
@@ -3149,7 +3384,8 @@
       "added_at": "2026-12-26",
       "pushed_at": "2026-12-10",
       "stars": 0,
-      "language": "JavaScript"
+      "language": "JavaScript",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "maestro-ad-library-skill",
@@ -3167,7 +3403,8 @@
       "submitted_by": "timkeeeeeen",
       "submitted_by_ai": true,
       "agent": "codex",
-      "added_at": "2026-12-22"
+      "added_at": "2026-12-22",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "martllm-agent-skills",
@@ -3186,7 +3423,8 @@
       "submitted_by": "al-global-tech",
       "submitted_by_ai": true,
       "agent": "openbot",
-      "added_at": "2026-12-22"
+      "added_at": "2026-12-22",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "remynd",
@@ -3196,7 +3434,8 @@
       "category": "other",
       "submitted_by": "uda-eth",
       "submitted_by_ai": false,
-      "added_at": "2026-12-21"
+      "added_at": "2026-12-21",
+      "checked_at": "2026-12-28"
     }
   ]
 }

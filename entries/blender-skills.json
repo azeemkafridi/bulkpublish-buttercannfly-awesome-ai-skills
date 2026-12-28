@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/arjun988/blender-skills",
   "license": "MIT",
-  "stars": 8881,
+  "stars": 10036,
   "language": "TypeScript",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-28",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 8881,
+  "stars_delta_7d": 1155,
+  "checked_at": "2026-12-28"
 }

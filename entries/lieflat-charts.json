@@ -10,11 +10,14 @@
     "codex"
   ],
   "github": "https://github.com/larashero3-dotcom/lieflat-charts",
-  "stars": 7218,
+  "stars": 7282,
   "language": "HTML",
   "pushed_at": "2026-11-12",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 7218,
+  "stars_delta_7d": 64,
+  "checked_at": "2026-12-28"
 }

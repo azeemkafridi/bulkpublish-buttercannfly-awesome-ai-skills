@@ -5,11 +5,14 @@
   "category": "testing-review-security",
   "github": "https://github.com/cloudflare/security-audit-skill",
   "license": "MIT",
-  "stars": 89292,
+  "stars": 90720,
   "language": "JavaScript",
   "pushed_at": "2026-12-17",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 89292,
+  "stars_delta_7d": 1428,
+  "checked_at": "2026-12-28"
 }

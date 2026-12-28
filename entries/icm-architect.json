@@ -5,11 +5,14 @@
   "category": "frontend-design-ui",
   "github": "https://github.com/RinDig/icm-architect",
   "license": "MIT",
-  "stars": 14382,
+  "stars": 15936,
   "language": "Python",
   "pushed_at": "2026-10-24",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 14382,
+  "stars_delta_7d": 1554,
+  "checked_at": "2026-12-28"
 }

@@ -11,10 +11,13 @@
   ],
   "github": "https://github.com/phuryn/pm-skills",
   "license": "MIT",
-  "stars": 28878,
+  "stars": 29057,
   "pushed_at": "2026-11-08",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 28878,
+  "stars_delta_7d": 179,
+  "checked_at": "2026-12-28"
 }

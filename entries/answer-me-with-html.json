@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/QingYunA/answer-me-with-html",
   "license": "MIT",
-  "stars": 7034,
+  "stars": 7150,
   "language": "JavaScript",
-  "pushed_at": "2026-12-18",
+  "pushed_at": "2026-12-24",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 7034,
+  "stars_delta_7d": 116,
+  "checked_at": "2026-12-28"
 }

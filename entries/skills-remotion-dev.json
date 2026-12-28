@@ -4,11 +4,14 @@
   "description": "Skills — open-source project hosted on GitHub.",
   "category": "devops-cloud-data",
   "github": "https://github.com/remotion-dev/skills",
-  "stars": 9907,
+  "stars": 10468,
   "language": "TypeScript",
-  "pushed_at": "2026-12-14",
+  "pushed_at": "2026-12-28",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 9907,
+  "stars_delta_7d": 561,
+  "checked_at": "2026-12-28"
 }

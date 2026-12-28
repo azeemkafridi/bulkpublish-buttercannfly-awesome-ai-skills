@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/alchaincyf/darwin-skill",
   "license": "MIT",
-  "stars": 7400,
+  "stars": 7494,
   "language": "HTML",
-  "pushed_at": "2026-12-11",
+  "pushed_at": "2026-12-24",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 7400,
+  "stars_delta_7d": 94,
+  "checked_at": "2026-12-28"
 }

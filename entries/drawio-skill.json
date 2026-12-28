@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/Agents365-ai/drawio-skill",
   "license": "MIT",
-  "stars": 11335,
+  "stars": 11520,
   "language": "Python",
-  "pushed_at": "2026-12-18",
+  "pushed_at": "2026-12-26",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 11335,
+  "stars_delta_7d": 185,
+  "checked_at": "2026-12-28"
 }

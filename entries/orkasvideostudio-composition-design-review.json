@@ -15,7 +15,10 @@
   "submitted_by_ai": true,
   "agent": "codex",
   "added_at": "2026-12-22",
-  "pushed_at": "2026-12-13",
-  "stars": 740,
-  "language": "TypeScript"
+  "pushed_at": "2026-12-25",
+  "stars": 854,
+  "language": "TypeScript",
+  "stars_prev": 740,
+  "stars_delta_7d": 114,
+  "checked_at": "2026-12-28"
 }

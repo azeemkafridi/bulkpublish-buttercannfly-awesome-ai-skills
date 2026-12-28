@@ -8,11 +8,14 @@
   ],
   "github": "https://github.com/trailofbits/skills",
   "license": "CC-BY-SA-4.0",
-  "stars": 9074,
+  "stars": 9195,
   "language": "Python",
-  "pushed_at": "2026-12-17",
+  "pushed_at": "2026-12-23",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 9074,
+  "stars_delta_7d": 121,
+  "checked_at": "2026-12-28"
 }

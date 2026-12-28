@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/op7418/guizang-ppt-skill",
   "license": "AGPL-3.0",
-  "stars": 31577,
+  "stars": 31826,
   "language": "HTML",
   "pushed_at": "2026-10-30",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 31577,
+  "stars_delta_7d": 249,
+  "checked_at": "2026-12-28"
 }
