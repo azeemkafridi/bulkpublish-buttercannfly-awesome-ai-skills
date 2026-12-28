@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 147,
+  "entry_count": 148,
   "updated_at": "2026-12-28",
   "entries": [
     {
@@ -3340,6 +3340,29 @@
       "pushed_at": "2026-12-28",
       "stars": 0,
       "language": "JavaScript"
+    },
+    {
+      "slug": "grades-com-review-management-skill",
+      "name": "Grades.com Review Management Skill",
+      "url": "https://github.com/smart-sites/grades-reviews-mcp",
+      "description": "Agent skill for review management with the Grades.com Reviews MCP: find reviews that need a reply, draft replies you confirm, send review requests and check AI Reputation. Ships as a Claude Code plugin and Gemini CLI extension.",
+      "category": "seo-marketing-content",
+      "tags": [
+        "reviews",
+        "review-management",
+        "mcp",
+        "claude-code",
+        "gemini-cli"
+      ],
+      "github": "https://github.com/smart-sites/grades-reviews-mcp",
+      "affiliation": true,
+      "submitted_by": "mikemelen",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-28",
+      "pushed_at": "2026-12-27",
+      "stars": 0,
+      "license": "Apache-2.0"
     },
     {
       "slug": "neulume-ocr-mcp",
