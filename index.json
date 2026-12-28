@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 146,
+  "entry_count": 147,
   "updated_at": "2026-12-28",
   "entries": [
     {
@@ -3386,6 +3386,30 @@
       "stars": 0,
       "language": "JavaScript",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "product-launch-video",
+      "name": "Product Launch Video",
+      "url": "https://github.com/BNB-LG/product-launch-video",
+      "description": "A local SKILL.md workflow for turning product screenshots and recordings into a storyboard, timed shot list and 12–60 second MP4 with Python and FFmpeg. Optional LeapLark footage generation is metered.",
+      "category": "seo-marketing-content",
+      "tags": [
+        "video",
+        "ffmpeg",
+        "storyboard",
+        "product-demo",
+        "agent-skills"
+      ],
+      "github": "https://github.com/BNB-LG/product-launch-video",
+      "affiliation": true,
+      "submitted_by": "BNB-LG",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-28",
+      "pushed_at": "2026-12-28",
+      "stars": 0,
+      "language": "Python",
+      "license": "MIT"
     },
     {
       "slug": "maestro-ad-library-skill",
