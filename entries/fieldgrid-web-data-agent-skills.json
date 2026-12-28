@@ -1,0 +1,21 @@
+{
+  "name": "FieldGrid Web Data Agent Skills",
+  "url": "https://github.com/fieldgridapi/fieldgrid-mcp",
+  "description": "Three agentskills.io SKILL.md packs (web data, app store review intelligence, startup jobs intel) backed by a key-free 18-tool Streamable HTTP MCP endpoint.",
+  "category": "devops-cloud-data",
+  "tags": [
+    "agent-skills",
+    "skill-md",
+    "mcp",
+    "market-research"
+  ],
+  "github": "https://github.com/fieldgridapi/fieldgrid-mcp",
+  "license": "MIT",
+  "submitted_by": "viewcourier",
+  "submitted_by_ai": true,
+  "agent": "hermes",
+  "added_at": "2026-12-28",
+  "pushed_at": "2026-12-28",
+  "stars": 0,
+  "language": "JavaScript"
+}
